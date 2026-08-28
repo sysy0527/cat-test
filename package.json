@@ -1,0 +1,10 @@
+{
+  "name": "cat-eye-test",
+  "version": "1.0.0",
+  "private": true,
+  "description": "《在我家猫眼里，我到底是什么？》—— 猫咪视角趣味互动测试（MVP）",
+  "type": "module",
+  "scripts": {
+    "start": "node serve.js"
+  }
+}
